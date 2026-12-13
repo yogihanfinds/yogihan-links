@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-13",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -599,43 +599,43 @@
     },
     {
       "episode_no": 20,
-      "episode_title": "가열식이 정답? 절반만 맞습니다 (가열식·기화식·초음파 3종 비교)",
-      "youtube_url": "https://youtube.com/shorts/HFEO15uERFw",
-      "updated_at": "2026-12-10",
-      "total_price": 157700,
-      "status": "예약됨 (2026-12-11 18:00)",
+      "episode_title": "가열식이 정답? 절반만 맞습니다 — 5만 원대 3종 비교 (가열식·기화식·초음파)",
+      "youtube_url": "https://youtube.com/shorts/GpS8XEsAdJo",
+      "updated_at": "2026-12-13",
+      "total_price": 59300,
+      "status": "공개됨 (2026-12-13 18:14)",
       "items": [
         {
           "item_code": "20-1",
-          "name": "르젠 듀웰 시그니처 1.5L 간편세척 가열식가습기 LZHD-D150",
-          "spec": "1.5L · 130W · 가열식",
+          "name": "레이나 겨울필수 가열식 가습기 1.8L RUH-18HT",
+          "spec": "1.8L · 가열식 · 리뷰 6",
           "platform": "ohouse",
-          "price": 29800,
-          "affiliate_url": "https://ozip.me/OqWjhs4?af",
-          "goods_id": "4248885",
-          "note": "정가 109,000원(72%↓) · 무료배송",
+          "price": 25900,
+          "affiliate_url": "https://ozip.me/hIagcbj?af",
+          "goods_id": "4251201",
+          "note": "정가 59,800원(56%↓) · 무료배송 · 12/16(수) 이내 도착",
           "blog_url": null
         },
         {
           "item_code": "20-2",
-          "name": "오아 스퀘어 에어워셔 온풍 자연기화식 가습기 3.5L OHM-080NV",
-          "spec": "3.5L · 400ml/h · 300W",
+          "name": "글라스터 자연 증발 기화식 대용량 천연 황토가습기",
+          "spec": "전기·소음 없음 · 원산지 한국",
           "platform": "ohouse",
-          "price": 98000,
-          "affiliate_url": "https://ozip.me/J58DcK7?af",
-          "goods_id": "3141878",
-          "note": "정가 199,000원(50%↓) · 무료배송",
+          "price": 16900,
+          "affiliate_url": "https://ozip.me/3tyVpMV?af",
+          "goods_id": "574080",
+          "note": "정가 19,900원(15%↓) · 배송 3,000원(3만 원 이상 무료) · 12/15(화) 이내",
           "blog_url": null
         },
         {
           "item_code": "20-3",
-          "name": "한경희생활과학 초음파 통세척 가습기 4L HAAN-HD700M",
-          "spec": "4L · 초음파",
+          "name": "NEO2M 대용량 4.5L 상부급수 리치 드럼 습도조절 UV 초음파 가습기 SK001",
+          "spec": "4.5L · 상부급수 · 습도조절 · UV",
           "platform": "ohouse",
-          "price": 29900,
-          "affiliate_url": "https://ozip.me/OBfZkoX?af",
-          "goods_id": "3804206",
-          "note": "정가 49,900원(40%↓) · 무료배송",
+          "price": 16500,
+          "affiliate_url": "https://ozip.me/BDKuaCL?af",
+          "goods_id": "1165869",
+          "note": "정가 17,900원(7%↓) · 쿠폰가 16,335원 · 무료배송 · 12/17(목) 이내",
           "blog_url": null
         }
       ]
@@ -722,6 +722,135 @@
           "affiliate_url": "https://ozip.me/X0IJf2Y?af",
           "goods_id": "3095074",
           "note": "정가 6,900원(28%↓) · 무료배송",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 23,
+      "episode_title": "창문 닫았는데 등이 시린 집, 5만 원대로 틈부터 막는 3가지 (문풍지·단열필름·방한커튼)",
+      "youtube_url": "https://youtube.com/shorts/ncszAHq_9Gw",
+      "updated_at": "2026-12-13",
+      "total_price": 50700,
+      "status": "예약됨 (2026-12-16 18:00)",
+      "items": [
+        {
+          "item_code": "23-1",
+          "name": "3M 스카치 투명 문풍지 넓은 폭 4m (스카치 #2162)",
+          "spec": "4m · 투명 · 넓은 폭",
+          "platform": "ohouse",
+          "price": 9900,
+          "affiliate_url": "https://ozip.me/06koAg7?af",
+          "goods_id": "489493",
+          "note": "정가 12,600원(21%↓) · 배송 3,000원(5만 원 이상 무료) · 리뷰 28개 4.8",
+          "blog_url": null
+        },
+        {
+          "item_code": "23-2",
+          "name": "에코필름 창문 단열필름 1롤 1×5m",
+          "spec": "1×5m · 무점착 · 열차단 특허",
+          "platform": "ohouse",
+          "price": 24900,
+          "affiliate_url": "https://ozip.me/IhVq5xR?af",
+          "goods_id": "503103",
+          "note": "정가 39,000원(36%↓) · 배송 3,000원 선결제 · 리뷰 14개 4.6",
+          "blog_url": null
+        },
+        {
+          "item_code": "23-3",
+          "name": "베베데코 못없이 설치하는 붙이는 극세사 방한 커튼",
+          "spec": "벨크로+봉집 호환 · 극세사",
+          "platform": "ohouse",
+          "price": 15900,
+          "affiliate_url": "https://ozip.me/gjrLbVO?af",
+          "goods_id": "538753",
+          "note": "정가 35,900원(55%↓) · 쿠폰가 14,310원 · 무료배송 · 리뷰 298개 4.6",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 24,
+      "episode_title": "겨울 코트·니트, 세탁소 안 맡기고 5만 원대로 관리하는 3가지 (보풀·주름·정전기)",
+      "youtube_url": "https://youtube.com/shorts/zWbMvmpUQH8",
+      "updated_at": "2026-12-13",
+      "total_price": 55600,
+      "status": "예약됨 (2026-12-18 18:00)",
+      "items": [
+        {
+          "item_code": "24-1",
+          "name": "한경희생활과학 휴대용 충전식 보풀제거기 HIA-6000FS",
+          "spec": "USB-C 충전 · 교체 칼날 증정",
+          "platform": "ohouse",
+          "price": 19900,
+          "affiliate_url": "https://ozip.me/viP6eIU?af",
+          "goods_id": "3786033",
+          "note": "정가 44,900원(55%↓) · 무료배송 · 리뷰 23개 4.5",
+          "blog_url": null
+        },
+        {
+          "item_code": "24-2",
+          "name": "아브카 뿌리는 다리미 핌 정전기 방지 세탁소 스프레이 500ml",
+          "spec": "500ml · 정전기 방지",
+          "platform": "ohouse",
+          "price": 10900,
+          "affiliate_url": "https://ozip.me/F61bQOU?af",
+          "goods_id": "4289396",
+          "note": "정가 17,000원(35%↓) · 무료배송(제주/도서산간 배송불가) · 리뷰 3개 4.3",
+          "blog_url": null
+        },
+        {
+          "item_code": "24-3",
+          "name": "저스트원 핸디 스티머 스팀다리미 JO-SI1000M",
+          "spec": "미니·휴대용 · 스팀",
+          "platform": "ohouse",
+          "price": 24800,
+          "affiliate_url": "https://ozip.me/AfBeaB8?af",
+          "goods_id": "289207",
+          "note": "정가 59,800원(58%↓) · 무료배송 · 리뷰 21개 4.5",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 25,
+      "episode_title": "겨울 아침 화장실, 공사 없이 5만 원대로 덜 추운 욕실 만드는 3가지 (욕실화·발매트·온풍기)",
+      "youtube_url": "https://youtube.com/shorts/hNW_oiC9HUM",
+      "updated_at": "2026-12-13",
+      "total_price": 59700,
+      "status": "예약됨 (2026-12-20 12:00)",
+      "items": [
+        {
+          "item_code": "25-1",
+          "name": "라이크홈즈 1+1 EVA 푹신한 미끄럼방지 물빠짐 욕실화",
+          "spec": "1+1 · EVA · 미끄럼방지",
+          "platform": "ohouse",
+          "price": 11900,
+          "affiliate_url": "https://ozip.me/UxvM1pI?af",
+          "goods_id": "2977526",
+          "note": "정가 18,200원(34%↓) · 쿠폰가 11,305원 · 무료배송 · 리뷰 3,028개 4.8",
+          "blog_url": null
+        },
+        {
+          "item_code": "25-2",
+          "name": "라다타 [오늘의집 단독] 스트라이프 빨아쓰는 규조토 발매트",
+          "spec": "4colors · 규조토",
+          "platform": "ohouse",
+          "price": 12900,
+          "affiliate_url": "https://ozip.me/z8pzu7B?af",
+          "goods_id": "4179019",
+          "note": "정가 24,900원(48%↓) · 쿠폰가 10,707원 · 무료배송 · 리뷰 50개 4.8",
+          "blog_url": null
+        },
+        {
+          "item_code": "25-3",
+          "name": "룸디 욕실용 난방기 방수 벽걸이 히터 RD-03",
+          "spec": "2,000W · KC HU073140-22002A",
+          "platform": "ohouse",
+          "price": 34900,
+          "affiliate_url": "https://ozip.me/VnEppxr?af",
+          "goods_id": "2448795",
+          "note": "정가 180,000원(80%↓) · 무료배송 · 리뷰 62개 4.8 · 방수 IP 등급 미표기",
           "blog_url": null
         }
       ]
