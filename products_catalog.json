@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-13",
+    "generated_at": "2026-12-14",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -851,6 +851,49 @@
           "affiliate_url": "https://ozip.me/VnEppxr?af",
           "goods_id": "2448795",
           "note": "정가 180,000원(80%↓) · 무료배송 · 리뷰 62개 4.8 · 방수 IP 등급 미표기",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 26,
+      "episode_title": "겨울 실내 빨래, 5만 원대로 마를 자리부터 만드는 3가지 (건조대·써큘레이터·제습제)",
+      "youtube_url": "https://youtube.com/shorts/HQaR47sN2GQ",
+      "updated_at": "2026-12-14",
+      "total_price": 56800,
+      "status": "예약됨 (2026-12-14 18:00)",
+      "items": [
+        {
+          "item_code": "26-1",
+          "name": "르엘 튼튼한 미니건조대 2단 접이식 수건 원룸 빨래 아이보리",
+          "spec": "2단 접이식 · 아이보리 · 미니",
+          "platform": "ohouse",
+          "price": 22000,
+          "affiliate_url": "https://ozip.me/KixqXck?af",
+          "goods_id": "3840895",
+          "note": "정가 30,900원(28%↓) · 무료배송 · 18:00 결제 시 오늘 출발 · 12/16 이내 97% · 리뷰 27개 4.9",
+          "blog_url": null
+        },
+        {
+          "item_code": "26-2",
+          "name": "아이리스 사계절 저소음 써큘레이터 탁상용 선풍기 IRS-CAC15N",
+          "spec": "180도 각도조절 · 4colors",
+          "platform": "ohouse",
+          "price": 24900,
+          "affiliate_url": "https://ozip.me/Y5zpT4f?af",
+          "goods_id": "2070874",
+          "note": "정가 44,800원(44%↓) · 무료배송 · 13:00 결제 시 오늘 출발 · 12/16 이내 89% · 리뷰 194개 4.7 · KC SU071928-16001 · 좌우 자동회전 없음",
+          "blog_url": null
+        },
+        {
+          "item_code": "26-3",
+          "name": "가성비가 브랜드다 습기타파 옷걸이 제습제 200G x 10개",
+          "spec": "옷걸이형 · 200g x 10",
+          "platform": "ohouse",
+          "price": 9900,
+          "affiliate_url": "https://ozip.me/ZpdI5Ln?af",
+          "goods_id": "2873312",
+          "note": "정가 19,900원(50%↓) · 무료배송 · 12:00 결제 시 오늘 출발 · 12/16 이내 93% · 리뷰 506개 4.8 · 안전확인 EB22-27-0038",
           "blog_url": null
         }
       ]
