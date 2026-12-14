@@ -984,6 +984,50 @@
           "blog_url": null
         }
       ]
+    },
+    {
+      "episode_no": 28,
+      "episode_title": "크리스마스 홈파티 테이블, 3종이면 파티룸 됩니다 (다 합쳐 5만 원대)",
+      "youtube_url": "https://youtube.com/shorts/774ku-qUKzc",
+      "updated_at": "2026-12-14",
+      "total_price": 56300,
+      "total_price_with_shipping": 62300,
+      "status": "예약됨 (2026-12-19 18:00)",
+      "items": [
+        {
+          "item_code": "28-1",
+          "name": "앤코튼 크리스마스 윈터체크 테이블 식탁 러너 180cm (4인용)",
+          "spec": "180cm(4인용) · 면 100% · 레드체크/그린체크",
+          "platform": "ohouse",
+          "price": 19900,
+          "affiliate_url": "https://ozip.me/3EyKLxh?af",
+          "goods_id": "1684433",
+          "note": "16,900원(130cm)~20,900원(220cm), 180cm 19,900원 · 정가 24,900원(32%↓) · 배송비 3,000원(판매처 10만 원 이상 무료) · 오늘출발 · 12/16(수) 이내 91% · 리뷰 243개 4.9 · 찬물 손세탁만(세탁기 사용 불가) · 제조국 대한민국",
+          "blog_url": null
+        },
+        {
+          "item_code": "28-2",
+          "name": "유투조명 포터블 미니 KC인증 무드등 머쉬룸 (3색 디밍)",
+          "spec": "160×230mm · 충전식 무선 · 3색 디밍",
+          "platform": "ohouse",
+          "price": 21500,
+          "affiliate_url": "https://ozip.me/rd9DnUK?af",
+          "goods_id": "2946473",
+          "note": "정가 45,000원(52%↓) · 배송비 3,000원 선결제 · 오늘출발 · 12/16(수) 이내 89% · 리뷰 1,523개 4.7 · KC 인증 · 고속 충전기 사용 시 금방 꺼진다는 문의(판매자 안내)",
+          "blog_url": null
+        },
+        {
+          "item_code": "28-3",
+          "name": "메종오브제 2+2 몬즈 보스톤 고블렛 유리잔 300ml (색 2종 선택)",
+          "spec": "300ml · 2+2 총 4개 · 화이트/오로라/블루/그린/퍼플",
+          "platform": "ohouse",
+          "price": 14900,
+          "affiliate_url": "https://ozip.me/ZXJzX3G?af",
+          "goods_id": "2323789",
+          "note": "정가 40,000원(62%↓) · 무료배송 · 12/17(목) 이내 92% · 리뷰 2,401개 4.8 · 선택1·2 각 2P = 총 4개 · 내열유리 아니라 식기세척기 사용 불가(판매자 답변) · 펄블랙 등 일부 색상 품절",
+          "blog_url": null
+        }
+      ]
     }
   ],
   "episodes_without_products": [
