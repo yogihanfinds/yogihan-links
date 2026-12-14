@@ -897,6 +897,49 @@
           "blog_url": null
         }
       ]
+    },
+    {
+      "episode_no": 29,
+      "episode_title": "부모님 겨울 선물, 5만 원대로 바구니째 만드는 3가지 (라탄 바구니·극세사 담요·이름 머그)",
+      "youtube_url": "https://youtube.com/shorts/JJdHDfkQnoA",
+      "updated_at": "2026-12-14",
+      "total_price": 58900,
+      "status": "예약됨 (2026-12-15 18:00)",
+      "items": [
+        {
+          "item_code": "29-1",
+          "name": "하우스레시피 PP라탄 ver.2 손잡이 직사각 바스켓 (L / 베이지)",
+          "spec": "L · 베이지 · PP라탄",
+          "platform": "ohouse",
+          "price": 24900,
+          "affiliate_url": "https://ozip.me/1dPkBvR?af",
+          "goods_id": "468560",
+          "note": "정가 32,000원(40%↓) · 쿠폰가 23,410원 · 무료배송 · 12:00 결제 시 오늘 출발 · 12/16 이내 92% · 리뷰 872개 4.7 · S 18,900원",
+          "blog_url": null
+        },
+        {
+          "item_code": "29-2",
+          "name": "베베데코 도톰한 양털 극세사 자수 담요 이불 블랭킷 카모마일 (100x150cm)",
+          "spec": "100x150cm · 플란넬 극세사",
+          "platform": "ohouse",
+          "price": 24500,
+          "affiliate_url": "https://ozip.me/QcdDj66?af",
+          "goods_id": "1014715",
+          "note": "정가 30,000원 · 무료배송 · 12:00 결제 시 오늘 출발 · 12/16 이내 94% · 리뷰 2,332개 4.8 · 75x100 14,500원",
+          "blog_url": null
+        },
+        {
+          "item_code": "29-3",
+          "name": "우리기쁜날 메시지각인머그컵 (무광 11oz, 색상·글씨체 선택)",
+          "spec": "11oz · 레이저 각인 주문제작",
+          "platform": "ohouse",
+          "price": 9500,
+          "affiliate_url": "https://ozip.me/KmfypMo?af",
+          "goods_id": "1686486",
+          "note": "정가 12,900원(26%↓) · 무료배송 · 주문제작 12/17 이내 도착 · 리뷰 1개 5.0 · 각인 후 교환/환불 불가",
+          "blog_url": null
+        }
+      ]
     }
   ],
   "episodes_without_products": [
