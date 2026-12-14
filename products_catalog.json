@@ -940,6 +940,50 @@
           "blog_url": null
         }
       ]
+    },
+    {
+      "episode_no": 27,
+      "episode_title": "연말 대청소 주방 기름때, 3종이면 후드까지 끝 (다 합쳐 5만 원대)",
+      "youtube_url": "https://youtube.com/shorts/smBsrkhlo0s",
+      "updated_at": "2026-12-14",
+      "total_price": 54400,
+      "total_price_with_shipping": 60400,
+      "status": "예약됨 (2026-12-17 18:00)",
+      "items": [
+        {
+          "item_code": "27-1",
+          "name": "프레이포잇 멀티 폼 다목적 클리너 500ml",
+          "spec": "500ml · 분사형 · 약산성",
+          "platform": "ohouse",
+          "price": 14900,
+          "affiliate_url": "https://ozip.me/hLXIX7T?af",
+          "goods_id": "2639040",
+          "note": "정가 19,900원(25%↓) · 배송비 3,000원(판매처 5만 원 이상 무료) · 12/16 이내 89% · 리뷰 152개 4.8 · 연마제 없이 니켈·스테인리스·크롬 사용 가능(판매자 답변) · 유칼립투스 향료 · 안전확인 EB23-01-0866",
+          "blog_url": null
+        },
+        {
+          "item_code": "27-2",
+          "name": "바이칸 주방 씽크대 욕실청소 브러쉬 3종세트 C타입 (자루솔+틈새솔+핸드솔)",
+          "spec": "3종 세트 · 덴마크 · VK-set3_C3",
+          "platform": "ohouse",
+          "price": 28600,
+          "affiliate_url": "https://ozip.me/jqro8Fn?af",
+          "goods_id": "1437265",
+          "note": "배송비 3,000원(판매처 5만 원 이상 무료) · 12/17 이내 85% · 리뷰 493개 4.8 · 색상 선택(흰색·빨강·파랑) · 옵션 선택 필요",
+          "blog_url": null
+        },
+        {
+          "item_code": "27-3",
+          "name": "기본에 빅사이즈 기름때 찌든때 전용 세정티슈 30매 x 3팩",
+          "spec": "30매 x 3팩 · 90장",
+          "platform": "ohouse",
+          "price": 10900,
+          "affiliate_url": "https://ozip.me/glK0ypi?af",
+          "goods_id": "2346143",
+          "note": "정가 12,900원(15%↓) · 무료배송 · 16:00까지 오늘 출발 · 12/16 이내 96% · 리뷰 379개 4.6 · 안전확인 HB23-01-0551",
+          "blog_url": null
+        }
+      ]
     }
   ],
   "episodes_without_products": [
