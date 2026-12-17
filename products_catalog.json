@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-17",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1025,6 +1025,26 @@
           "affiliate_url": "https://ozip.me/ZXJzX3G?af",
           "goods_id": "2323789",
           "note": "정가 40,000원(62%↓) · 무료배송 · 12/17(목) 이내 92% · 리뷰 2,401개 4.8 · 선택1·2 각 2P = 총 4개 · 내열유리 아니라 식기세척기 사용 불가(판매자 답변) · 펄블랙 등 일부 색상 품절",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 30,
+      "episode_title": "겨울 아침 차 앞유리 김서림, 티슈 한 장이면 끝 (5,900원)",
+      "youtube_url": "https://youtube.com/shorts/b3h7QkB0WVw",
+      "updated_at": "2026-12-17",
+      "total_price": 5900,
+      "status": "예약됨 (2026-12-19 12:00)",
+      "items": [
+        {
+          "item_code": "30-1",
+          "name": "리카버리 안티포그 김서림 방지 티슈 200ml",
+          "spec": "200ml · 유리·거울용 · 티슈형 (RECARVERY)",
+          "platform": "coupang",
+          "price": 5900,
+          "affiliate_url": "https://link.coupang.com/a/jxZlMJKnzU",
+          "note": "2개 11,800원(100ml당 2,950원) · 로켓배송 · 리뷰 589개 (2026-12-17 lowchart 기준, 쿠팡 본사이트 403) · 분류 세차용품/사용부위 유리·거울 · productId 6073856494 / itemId 11225824497",
           "blog_url": null
         }
       ]
