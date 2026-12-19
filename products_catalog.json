@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-17",
+    "generated_at": "2026-12-19",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1048,6 +1048,18 @@
           "blog_url": null
         }
       ]
+    }
+  ],
+  "extra_items": [
+    {
+      "item_code": "릴스-1",
+      "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지",
+      "spec": "크림베이지 · 1개 · 자석 양문형 · 방수코팅·엠보싱",
+      "platform": "coupang",
+      "price": 20400,
+      "affiliate_url": "https://link.coupang.com/a/jzZU1fzvWK",
+      "note": "18% 할인 20,400원(정가 24,900원) · 와우회원가 19,380원 · 로켓배송 · 리뷰 919개 (2026-12-19 lowchart 기준, 쿠팡 본사이트 403) · 인스타그램 릴스(yogihanreels)용 링크 · productId 9103540909 / itemId 26763183969 / vendorItemId 93734050383",
+      "blog_url": null
     }
   ],
   "episodes_without_products": [

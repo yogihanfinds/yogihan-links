@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>요긴한발견 꿀템 링크 모음 | 쇼츠 번호별 상품 링크</title>
-<meta name="description" content="요긴한발견 쇼츠에 소개된 생활 꿀템 75개를 최신 편(#28·#29)부터 번호별로 모은 쿠팡 파트너스·오늘의집 큐레이터 링크 모음입니다.">
+<meta name="description" content="요긴한발견 쇼츠에 소개된 생활 꿀템 76개와 인스타그램 릴스 추천 상품 1개를 최신 편(#30)부터 번호별로 모은 쿠팡 파트너스·오늘의집 큐레이터 링크 모음입니다.">
 <meta name="theme-color" content="#fbf7f2">
 <meta property="og:title" content="요긴한발견 꿀템 링크 모음">
-<meta property="og:description" content="쇼츠에 나온 생활 꿀템 75개를 편 번호별로 한 번에. 쿠팡·오늘의집 링크 모음.">
+<meta property="og:description" content="쇼츠에 나온 생활 꿀템 76개와 릴스 추천 1개를 편 번호별로 한 번에. 쿠팡·오늘의집 링크 모음.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yogihanfinds.github.io/yogihan-links/">
 <meta property="og:image" content="https://yogihanfinds.github.io/yogihan-links/assets/yogihan-profile.jpg">
@@ -333,10 +333,63 @@ main{padding-top:2px}
     return norm(hay).indexOf(q) !== -1;
   }
 
+  function matchExtra(it, q) {
+    if (!q) return true;
+    var hay = [it.name, it.spec, it.note, it.item_code, "#" + it.item_code,
+               "릴스 추천", PLATFORM[it.platform]].join(" ");
+    return norm(hay).indexOf(q) !== -1;
+  }
+
+  function itemHtml(it, epAttr) {
+    var code = String(it.item_code);
+    var out = [];
+    out.push('<li><a class="p" href="' + esc(it.affiliate_url) + '" data-ep="' + epAttr +
+      '" data-code="' + esc(code) + '" data-pf="' + esc(it.platform) + '" data-url="' + esc(it.affiliate_url) + '">');
+    out.push('  <span class="l">');
+    out.push('    <span class="code">#' + esc(code) + '</span>' +
+      '<span class="badge ' + esc(it.platform) + '">' + (PLATFORM[it.platform] || it.platform) + '</span>');
+    out.push('    <span class="nm">' + esc(it.name) + '</span>');
+    out.push('    <span class="sp">' + esc(it.spec) + '</span>');
+    if (it.note) {
+      var warn = /연결|품절|→|제작 시|대신/.test(it.note);
+      out.push('    <span class="note' + (warn ? ' warn' : '') + '">※ ' + esc(it.note) + '</span>');
+    }
+    out.push('  </span>');
+    out.push('  <span class="r">');
+    out.push('    <span class="price">' + won(it.price) + '</span>');
+    out.push('    <span class="buy">보러가기 <span class="ar">›</span></span>');
+    out.push('  </span>');
+    out.push('</a></li>');
+    if (it.blog_url) {
+      out.push('<li class="blog" style="margin:-3px 0 0 12px;font-size:10.5px">' +
+        '<a href="' + esc(it.blog_url) + '" target="_blank" rel="noopener">자세한 비교글 보기 ↗</a></li>');
+    }
+    return out.join("");
+  }
+
   function render() {
     var q = norm(query);
     var html = [];
-    var totalItems = 0, shownItems = 0, shownEps = 0;
+    var totalItems = 0, shownItems = 0, shownEps = 0, shownExtra = 0;
+
+    /* 편 번호가 없는 릴스 추천 상품(extra_items) — 카탈로그에 있을 때만 맨 위에 표시 */
+    var extras = (DATA.extra_items || []).filter(function (it) { return matchExtra(it, q); });
+    if (extras.length && (chip === "all" || chip === "extra")) {
+      shownExtra = extras.length; shownItems += extras.length;
+      var xsum = extras.reduce(function (a, b) { return a + Number(b.price || 0); }, 0);
+      html.push('<section class="ep" id="ep-extra">');
+      html.push('  <div class="eh">');
+      html.push('    <div class="eh1"><span class="epb">릴스 추천</span>' +
+        '<span class="ehm">총 ' + extras.length + '개 · 합계 <b style="color:var(--ink2)">' + won(xsum) + '</b>' +
+        '<span class="dot">·</span><span>인스타그램 릴스용 링크</span>' +
+        '<span class="dot">·</span><span>' + mmdd(DATA.site.generated_at) + ' 기준</span></span></div>');
+      html.push('    <h2>인스타그램 릴스 추천 상품</h2>');
+      html.push('  </div>');
+      html.push('  <ul class="plist">');
+      extras.forEach(function (it) { html.push(itemHtml(it, "extra")); });
+      html.push('  </ul>');
+      html.push('</section>');
+    }
 
     DATA.episodes.forEach(function (ep) {
       var items = ep.items.filter(function (it) { return matchItem(ep, it, q); });
@@ -355,30 +408,7 @@ main{padding-top:2px}
       html.push('    <h2>' + esc(ep.episode_title) + '</h2>');
       html.push('  </div>');
       html.push('  <ul class="plist">');
-      items.forEach(function (it) {
-        var code = String(it.item_code);
-        html.push('<li><a class="p" href="' + esc(it.affiliate_url) + '" data-ep="' + ep.episode_no +
-          '" data-code="' + esc(code) + '" data-pf="' + esc(it.platform) + '" data-url="' + esc(it.affiliate_url) + '">');
-        html.push('  <span class="l">');
-        html.push('    <span class="code">#' + esc(code) + '</span>' +
-          '<span class="badge ' + esc(it.platform) + '">' + (PLATFORM[it.platform] || it.platform) + '</span>');
-        html.push('    <span class="nm">' + esc(it.name) + '</span>');
-        html.push('    <span class="sp">' + esc(it.spec) + '</span>');
-        if (it.note) {
-          var warn = /연결|품절|→|제작 시|대신/.test(it.note);
-          html.push('    <span class="note' + (warn ? ' warn' : '') + '">※ ' + esc(it.note) + '</span>');
-        }
-        html.push('  </span>');
-        html.push('  <span class="r">');
-        html.push('    <span class="price">' + won(it.price) + '</span>');
-        html.push('    <span class="buy">보러가기 <span class="ar">›</span></span>');
-        html.push('  </span>');
-        html.push('</a></li>');
-        if (it.blog_url) {
-          html.push('<li class="blog" style="margin:-3px 0 0 12px;font-size:10.5px">' +
-            '<a href="' + esc(it.blog_url) + '" target="_blank" rel="noopener">자세한 비교글 보기 ↗</a></li>');
-        }
-      });
+      items.forEach(function (it) { html.push(itemHtml(it, ep.episode_no)); });
       html.push('  </ul>');
       html.push('</section>');
     });
@@ -386,15 +416,19 @@ main{padding-top:2px}
     elList.innerHTML = html.join("");
     elEmpty.style.display = shownItems ? "none" : "block";
 
+    var epItemsShown = shownItems - shownExtra;
+    var countParts = [];
+    if (epItemsShown || !shownExtra) countParts.push('<em>' + epItemsShown + '</em>개 상품 · ' + shownEps + '편');
+    if (shownExtra) countParts.push('릴스 추천 <em>' + shownExtra + '</em>개');
     elCount.innerHTML = shownItems
-      ? '<span><em>' + shownItems + '</em>개 상품 · ' + shownEps + '편' + (q ? ' 검색 결과' : '') + '</span>' +
+      ? '<span>' + countParts.join(' · ') + (q ? ' 검색 결과' : '') + '</span>' +
         '<a href="' + esc(DATA.site.summary_video_url) + '" target="_blank" rel="noopener">27개 총정리 영상 보기 ↗</a>'
       : '<span>검색 결과 없음</span>';
 
     /* 클릭 기록: 이동(앱 딥링크)은 그대로, 로그만 논블로킹 전송 */
     elList.querySelectorAll("a.p").forEach(function (a) {
       a.addEventListener("click", function () {
-        logClick(Number(a.dataset.ep), a.dataset.code, a.dataset.pf, a.dataset.url);
+        logClick(a.dataset.ep === "extra" ? null : Number(a.dataset.ep), a.dataset.code, a.dataset.pf, a.dataset.url);
       }, { passive: true });
     });
   }
@@ -405,6 +439,9 @@ main{padding-top:2px}
       html.push('<button class="chip' + (String(ep.episode_no) === chip ? " on" : "") + '" data-no="' +
         ep.episode_no + '" role="tab">#' + ep.episode_no + '</button>');
     });
+    if ((DATA.extra_items || []).length) {
+      html.push('<button class="chip' + (chip === "extra" ? " on" : "") + '" data-no="extra" role="tab">릴스 추천</button>');
+    }
     elChips.innerHTML = html.join("");
     elChips.querySelectorAll(".chip").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -468,8 +505,10 @@ main{padding-top:2px}
       DATA = data;
       DATA.episodes.sort(function (a, b) { return b.episode_no - a.episode_no; });
       var nItems = DATA.episodes.reduce(function (a, e) { return a + e.items.length; }, 0);
+      var nExtra = (DATA.extra_items || []).length;
       var nums = DATA.episodes.map(function (e) { return e.episode_no; });
-      elStats.innerHTML = '<b>' + DATA.episodes.length + '편</b> · ' + nItems + '개 상품 · #' +
+      elStats.innerHTML = '<b>' + DATA.episodes.length + '편</b> · ' + nItems + '개 상품' +
+        (nExtra ? ' · 릴스 추천 ' + nExtra + '개' : '') + ' · #' +
         String(Math.min.apply(null, nums)) + '–#' + String(Math.max.apply(null, nums)) +
         ' · 최신순';
       elLoad.style.display = "none";
