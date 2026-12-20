@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-19",
+    "generated_at": "2026-12-20",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1045,6 +1045,26 @@
           "price": 5900,
           "affiliate_url": "https://link.coupang.com/a/jxZlMJKnzU",
           "note": "2개 11,800원(100ml당 2,950원) · 로켓배송 · 리뷰 589개 (2026-12-17 lowchart 기준, 쿠팡 본사이트 403) · 분류 세차용품/사용부위 유리·거울 · productId 6073856494 / itemId 11225824497",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 31,
+      "episode_title": "캔이 손으로 안 열릴 때, 이거 하나면 끝 (51,580원)",
+      "youtube_url": "https://youtube.com/shorts/q7QP2DGBMVI",
+      "updated_at": "2026-12-20",
+      "total_price": 51580,
+      "status": "예약됨 (2026-12-21 18:00)",
+      "items": [
+        {
+          "item_code": "31-1",
+          "name": "OXO 스무즈엣지 캔 오프너 1049953V2",
+          "spec": "스테인리스 스틸 · 19.65×7.62cm · 177g · OXO Good Grips Smooth Edge Can Opener",
+          "platform": "coupang",
+          "price": 51580,
+          "affiliate_url": "https://link.coupang.com/a/jDnsq6zPoG",
+          "note": "정가 65,600원(21%↓) · 무료배송 · 해외직구(우체국 EMS) 1월 5일 도착 예정 · 리뷰 0개 · 식기세척기 사용 불가(손세탁만) · 2026-12-20 쿠팡 상품페이지 확인 · productId 9726015968 / itemId 29105375478",
           "blog_url": null
         }
       ]
