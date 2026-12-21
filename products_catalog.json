@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-22",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1065,6 +1065,46 @@
           "price": 51580,
           "affiliate_url": "https://link.coupang.com/a/jDnsq6zPoG",
           "note": "정가 65,600원(21%↓) · 무료배송 · 해외직구(우체국 EMS) 1월 5일 도착 예정 · 리뷰 0개 · 식기세척기 사용 불가(손세탁만) · 2026-12-20 쿠팡 상품페이지 확인 · productId 9726015968 / itemId 29105375478",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 32,
+      "episode_title": "겨울 현관 찬바람, 5만원대 3종으로 막는 순서",
+      "youtube_url": "https://youtube.com/shorts/hMNAQ-uxj40",
+      "updated_at": "2026-12-22",
+      "total_price": 56090,
+      "status": "예약됨 (2026-12-22 18:00)",
+      "items": [
+        {
+          "item_code": "32-1",
+          "name": "1+1 로벨스 방문 틈새막이 문틈 틈막이 외풍 불빛 차단 아기 발끼임방지",
+          "spec": "2개 · 블랙 95cm",
+          "platform": "coupang",
+          "price": 10700,
+          "affiliate_url": "https://link.coupang.com/a/jFTWaWLs7w",
+          "note": "1개당 5,350원 · 정가 11,800원(9%↓) · 로켓배송 · 리뷰 469개 · productId 8565566305 / itemId 24809981253 · 2026-12-20 lowchart 기준(쿠팡 직접 403)",
+          "blog_url": null
+        },
+        {
+          "item_code": "32-2",
+          "name": "Perfectforyou 현관문 문틈 방음 방풍 고무패킹",
+          "spec": "그레이 · 4개",
+          "platform": "coupang",
+          "price": 16350,
+          "affiliate_url": "https://link.coupang.com/a/jFTKG2Eh9U",
+          "note": "1개당 4,088원 · 정가 30,800원 · 로켓배송 · 리뷰 1,428개(헤이딜 12/21, 로우차트 1,441개) · productId 9458865878 / itemId 29197456111 · 2026-12-21 확인(쿠팡 직접 403)",
+          "blog_url": null
+        },
+        {
+          "item_code": "32-3",
+          "name": "다샵 벨크로 부착형 방문 현관용 일체형 자석 방풍 바람막이 3중 에어캡",
+          "spec": "투명 · 2개",
+          "platform": "coupang",
+          "price": 29040,
+          "affiliate_url": "https://link.coupang.com/a/jFTINXXVV6",
+          "note": "1개당 14,520원 · 로켓배송 · 리뷰 425개 · productId 273837321 / itemId 29257651634 · 2026-12-22 lowchart 기준(쿠팡 직접 403)",
           "blog_url": null
         }
       ]
