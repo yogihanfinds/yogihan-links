@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-22",
+    "generated_at": "2026-12-23",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1105,6 +1105,46 @@
           "price": 29040,
           "affiliate_url": "https://link.coupang.com/a/jFTINXXVV6",
           "note": "1개당 14,520원 · 로켓배송 · 리뷰 425개 · productId 273837321 / itemId 29257651634 · 2026-12-22 lowchart 기준(쿠팡 직접 403)",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 33,
+      "episode_title": "크리스마스이브 집콕 영화, 5만원대로 분위기 만드는 3종",
+      "youtube_url": "https://youtube.com/shorts/hyyrdJXs1TI",
+      "updated_at": "2026-12-23",
+      "total_price": 57300,
+      "status": "예약됨 (2026-12-23 18:00)",
+      "items": [
+        {
+          "item_code": "33-1",
+          "name": "우주인 오로라 무드등 USB 은하수 조명 수면등 감성 인테리어",
+          "spec": "흑백 · USB 전원",
+          "platform": "coupang",
+          "price": 33700,
+          "affiliate_url": "https://link.coupang.com/a/jHx7U34d0S",
+          "note": "로켓배송 · 리뷰 438개 · productId 8126757067 / itemId 23070780073 · 2026-12-23 lowchart 기준(쿠팡 직접 403)",
+          "blog_url": null
+        },
+        {
+          "item_code": "33-2",
+          "name": "Jeernare 대형 양면 극세사 담요 포근포근 밍크 담요 캠핑 소파 블랭킷 세탁 가능 정전기 방지",
+          "spec": "대형 · 양면 극세사",
+          "platform": "coupang",
+          "price": 14980,
+          "affiliate_url": "https://link.coupang.com/a/jHx9XiSSFo",
+          "note": "로켓배송 · 리뷰 648개 · productId 8992434163 / itemId 26656495330 · 2026-12-21 lowchart 기준(쿠팡 직접 403)",
+          "blog_url": null
+        },
+        {
+          "item_code": "33-3",
+          "name": "리빙메이트 논슬립 패스트푸드 트레이",
+          "spec": "브라운 · 2개",
+          "platform": "coupang",
+          "price": 8620,
+          "affiliate_url": "https://link.coupang.com/a/jHygVpLekC",
+          "note": "1개당 4,310원 · 로켓배송 · 리뷰 246개 · productId 9004055074 / itemId 29202800190 · 2026-12-18 lowchart 기준(쿠팡 직접 403)",
           "blog_url": null
         }
       ]
