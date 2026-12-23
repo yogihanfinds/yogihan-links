@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1145,6 +1145,46 @@
           "price": 8620,
           "affiliate_url": "https://link.coupang.com/a/jHygVpLekC",
           "note": "1개당 4,310원 · 로켓배송 · 리뷰 246개 · productId 9004055074 / itemId 29202800190 · 2026-12-18 lowchart 기준(쿠팡 직접 403)",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 34,
+      "episode_title": "연말 대청소 욕실 물때, 3종이면 끝나는 순서",
+      "youtube_url": "https://youtube.com/shorts/_awxy9DHnOI",
+      "updated_at": "2026-12-24",
+      "total_price": 43050,
+      "status": "예약됨 (2026-12-24 18:00)",
+      "items": [
+        {
+          "item_code": "34-1",
+          "name": "홈스타 핑크파워 욕실 찌든때 클리너",
+          "spec": "510ml · 1개",
+          "platform": "coupang",
+          "price": 5450,
+          "affiliate_url": "https://link.coupang.com/a/jJevXBzkpU",
+          "note": "1단계 불림 · 로켓배송 · 리뷰 25,666개 · productId 8165713116 / itemId 28694752239 / vendorItemId 95635976823 · 2026-12-23 lowchart 기준(쿠팡 직접 403) · 산성 세제(pH 2.0~4.0), 락스(염소계)와 혼용 금지",
+          "blog_url": null
+        },
+        {
+          "item_code": "34-2",
+          "name": "88그로스 화장실 무선 전동 욕실 청소기",
+          "spec": "BP202501WH · 화이트",
+          "platform": "coupang",
+          "price": 25800,
+          "affiliate_url": "https://link.coupang.com/a/jJeybMfh00",
+          "note": "2단계 닦기 · 로켓배송 · 리뷰 4,200개 · productId 7606164789 / itemId 24951158790 / vendorItemId 93613736095 · 2026-12-24 lowchart 기준(쿠팡 직접 403) · IPX6 방수 · 2,000mAh · 사용시간 최대 1시간 40분",
+          "blog_url": null
+        },
+        {
+          "item_code": "34-3",
+          "name": "나노피코 올인원 셀프나노코팅",
+          "spec": "300ml · 전용 타월 포함",
+          "platform": "coupang",
+          "price": 11800,
+          "affiliate_url": "https://link.coupang.com/a/jJez9Spsdw",
+          "note": "3단계 코팅 · 로켓배송 · 리뷰 1,402개 · productId 8830172530 / itemId 25729119527 / vendorItemId 92715262429 · 2026-12-23 lowchart 기준(쿠팡 직접 403) · 장갑·마스크·환기 후 사용",
           "blog_url": null
         }
       ]
