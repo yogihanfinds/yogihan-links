@@ -6,7 +6,7 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
@@ -1185,6 +1185,46 @@
           "price": 11800,
           "affiliate_url": "https://link.coupang.com/a/jJez9Spsdw",
           "note": "3단계 코팅 · 로켓배송 · 리뷰 1,402개 · productId 8830172530 / itemId 25729119527 / vendorItemId 92715262429 · 2026-12-23 lowchart 기준(쿠팡 직접 403) · 장갑·마스크·환기 후 사용",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 35,
+      "episode_title": "크리스마스 아침 홈카페, 5만원대 3종 세팅",
+      "youtube_url": "https://youtube.com/shorts/tb8-DUISI-M",
+      "updated_at": "2026-12-25",
+      "total_price": 54860,
+      "status": "예약됨 (2026-12-25 18:00)",
+      "items": [
+        {
+          "item_code": "35-1",
+          "name": "한국도자기 탑초이스 투톤 머그 컵 선물용 (코스터 포함)",
+          "spec": "1p · 블루 · 코스터 포함",
+          "platform": "coupang",
+          "price": 11760,
+          "affiliate_url": "https://link.coupang.com/a/jKL4OBzPXw",
+          "note": "1단계 머그 · 로켓배송 · 리뷰 1,446개 · productId 7614313850 / itemId 20173513661 / vendorItemId 87265612248 · 2026-12-25 lowchart 기준(쿠팡 직접 403) · 도자기제 85×85×92mm, 전자레인지 사용 가능(리뷰)",
+          "blog_url": null
+        },
+        {
+          "item_code": "35-2",
+          "name": "이노웰 USB 보온 컵워머 머그워머 컵받침대",
+          "spec": "피치핑크 · 1개",
+          "platform": "coupang",
+          "price": 19900,
+          "affiliate_url": "https://link.coupang.com/a/jKL6Oc2bFk",
+          "note": "2단계 컵워머 · 로켓배송 · 리뷰 404개 · productId 7621515884 / itemId 20207519674 / vendorItemId 87492051557 · 2026-12-25 lowchart 기준(쿠팡 직접 403) · USB 5V·10W·KC R-R-buM-A211·과열감지 · 발열판 화상 주의",
+          "blog_url": null
+        },
+        {
+          "item_code": "35-3",
+          "name": "메종오브제 포피 프롬플라워 디저트 플레이트 4종 세트",
+          "spec": "앵초 + 제라늄 + 수선화 + 수국 · 1세트(4종)",
+          "platform": "coupang",
+          "price": 23200,
+          "affiliate_url": "https://link.coupang.com/a/jKL8CgteaO",
+          "note": "3단계 디저트 접시 · 로켓배송 · 리뷰 38개 · productId 8350688325 / itemId 24124942957 / vendorItemId 91144076189 · 2026-12-20 lowchart 기준(쿠팡 직접 403) · 도자기제 17.5×2cm 306g · 식기세척기·전자레인지 가능, 직화·오븐 불가",
           "blog_url": null
         }
       ]
