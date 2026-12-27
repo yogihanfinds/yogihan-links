@@ -1268,6 +1268,46 @@
           "blog_url": null
         }
       ]
+    },
+    {
+      "episode_no": 38,
+      "episode_title": "연말 냉장고 정리, 문부터 비우는 3종",
+      "youtube_url": "https://youtube.com/shorts/1l7mQJnGOLU",
+      "updated_at": "2026-12-27",
+      "total_price": 50700,
+      "status": "예약됨 (2026-12-28 18:00)",
+      "items": [
+        {
+          "item_code": "38-1",
+          "name": "달팽이리빙 퀴진드마망 냉장고 도어포켓 정리함",
+          "spec": "투명 · 8개",
+          "platform": "coupang",
+          "price": 14500,
+          "affiliate_url": "https://link.coupang.com/a/jO6QCHYfAG",
+          "note": "1단계 문 선반 · 로켓배송 · 리뷰 1,253개 · productId 7225161451 / itemId 18319549623 / vendorItemId 85464342701 · 2026-12-27 쿠팡 상품 페이지 현재가 확인(정가 26,500원) · 110×90×115mm · PET · 손잡이 있음 · 문 선반 구조에 따라 일부만 들어갈 수 있음",
+          "blog_url": null
+        },
+        {
+          "item_code": "38-2",
+          "name": "코멧 키친 냉장고 정리 트레이 + 납작 용기 600ml x 10p 세트",
+          "spec": "1세트(트레이 1 + 납작 용기 600ml 10개)",
+          "platform": "coupang",
+          "price": 24220,
+          "affiliate_url": "https://link.coupang.com/a/jO6SPHPYRM",
+          "note": "2단계 선반 · 로켓배송 · 리뷰 335개 · productId 8316796485 / itemId 24002655577 / vendorItemId 91023408398 · 2026-12-27 쿠팡 상품 페이지 현재가 확인(정가 34,500원) · 트레이 360×175×72mm · 용기 193×125×33mm · BPA FREE · 뚜껑 포함",
+          "blog_url": null
+        },
+        {
+          "item_code": "38-3",
+          "name": "헤오드 스멜제로 냉장고 탈취제 2개입",
+          "spec": "1박스 · 30g×2 · 무향",
+          "platform": "coupang",
+          "price": 11980,
+          "affiliate_url": "https://link.coupang.com/a/jO6U0TRZOm",
+          "note": "3단계 냄새 · 로켓배송 · 리뷰 237개 · productId 9738745235 / itemId 29146909496 / vendorItemId 96070234034 · 2026-12-27 쿠팡 상품 페이지 확인(정가 16,400원, 쿠폰 500원 적용가 11,980원) · 식품 원료 기반 고체형 · 1개당 300~400L · 권장 사용 약 3개월 · 전자레인지 재사용 가능",
+          "blog_url": null
+        }
+      ]
     }
   ],
   "extra_items": [
