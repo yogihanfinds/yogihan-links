@@ -1348,6 +1348,46 @@
           "blog_url": null
         }
       ]
+    },
+    {
+      "episode_no": 40,
+      "episode_title": "새해 책상 세팅, 받치고 밝히고 깔면 3종 완성",
+      "youtube_url": "https://youtube.com/shorts/pRXVHCeMXOc",
+      "updated_at": "2026-12-30",
+      "total_price": 55150,
+      "status": "예약됨 (2026-12-30 18:00)",
+      "items": [
+        {
+          "item_code": "40-1",
+          "name": "레토 높이 15cm 우드 메탈 모니터 받침대 LMS-PB10",
+          "spec": "블랙 · 1개 · 55×21×15cm",
+          "platform": "coupang",
+          "price": 12900,
+          "affiliate_url": "https://link.coupang.com/a/jTa2Y7sbxk",
+          "note": "1단계 받치기 · 로켓배송 · 리뷰 781개 · productId 6726893647 / itemId 15661465509 / vendorItemId 82877257960 · 2026-12-30 로우차트 현재가 확인 · 2kg · 강철+파티클보드",
+          "blog_url": null
+        },
+        {
+          "item_code": "40-2",
+          "name": "Airwit 모니터 조명 클립형 LED 와이드 책상스탠드 듀얼 헤드",
+          "spec": "화이트 · 80cm 듀얼 헤드 · 플리커프리 · 무단계 밝기·색온도",
+          "platform": "coupang",
+          "price": 32550,
+          "affiliate_url": "https://link.coupang.com/a/jTbhq4fxPE",
+          "note": "2단계 밝히기 · 로켓배송 · 리뷰 418개 · productId 9274281775 / itemId 28962770305 / vendorItemId 95892834924 · 2026-12-30 로우차트 현재가 확인 · 접이식 클립형",
+          "blog_url": null
+        },
+        {
+          "item_code": "40-3",
+          "name": "야스트 가죽 데스크 매트 책상 패드 논슬립 와이드 장패드",
+          "spec": "라이트 그레이 · 80×40cm · 2mm 인조가죽",
+          "platform": "coupang",
+          "price": 9700,
+          "affiliate_url": "https://link.coupang.com/a/jTbjiqcI9c",
+          "note": "3단계 깔기 · 로켓배송 · 리뷰 15,844개 · productId 5597399414 / itemId 9003820842 / vendorItemId 76290281667 · 2026-12-30 로우차트 현재가 확인 · 생활방수 · 논슬립 스웨이드 뒷면",
+          "blog_url": null
+        }
+      ]
     }
   ],
   "extra_items": [
