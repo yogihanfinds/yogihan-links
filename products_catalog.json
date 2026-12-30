@@ -1388,6 +1388,46 @@
           "blog_url": null
         }
       ]
+    },
+    {
+      "episode_no": 41,
+      "episode_title": "연말 집 한 바퀴 리셋, 현관부터 주방까지 3종이면 끝",
+      "youtube_url": "https://youtube.com/shorts/0awooRS6wB0",
+      "updated_at": "2026-12-31",
+      "total_price": 52530,
+      "status": "예약됨 (2026-12-31 18:00)",
+      "items": [
+        {
+          "item_code": "41-1",
+          "name": "코멧 홈 미끄럼방지 쿠션 코일 현관 매트",
+          "spec": "그레이 + 블랙 · 1개 · 60×90cm · 두께 20mm",
+          "platform": "coupang",
+          "price": 11780,
+          "affiliate_url": "https://link.coupang.com/a/jUNGL4xZRI",
+          "note": "1단계 현관 털고 · 로켓배송 · 리뷰 923개 · productId 8513461424 / itemId 24644809259 / vendorItemId 91655544278 · 2026-12-31 로우차트 현재가 확인 · 미끄럼방지 PVC 패드",
+          "blog_url": null
+        },
+        {
+          "item_code": "41-2",
+          "name": "[먼지없는] 커버무드 스트라이프 소파 커버 + 자체제작 고정 스펀지",
+          "spec": "말차 그린 · 1개 · 고정 스펀지 포함",
+          "platform": "coupang",
+          "price": 21400,
+          "affiliate_url": "https://link.coupang.com/a/jUNIRUrS7o",
+          "note": "2단계 거실 씌우고 · 로켓배송 · 리뷰 797개 · productId 8844987628 / itemId 26737630836 / vendorItemId 91577870658 · 2026-12-31 로우차트 현재가 확인 · 고탄력 스트라이프 · 1인용(가로 80~120cm)~5인용(265~330cm) 사이즈별 가격 상이",
+          "blog_url": null
+        },
+        {
+          "item_code": "41-3",
+          "name": "디어커스 처마 싱크대 물막이 스탠다드",
+          "spec": "딥그레이 · 1개 · 폭 50cm",
+          "platform": "coupang",
+          "price": 19350,
+          "affiliate_url": "https://link.coupang.com/a/jUNLfqWvam",
+          "note": "3단계 주방 막고 · 로켓배송 · 리뷰 1,335개 · productId 8643497322 / itemId 24706480297 / vendorItemId 91715947236 · 2026-12-30 로우차트 현재가 확인 · 실리콘 100% · 처마형 흡착",
+          "blog_url": null
+        }
+      ]
     }
   ],
   "extra_items": [
